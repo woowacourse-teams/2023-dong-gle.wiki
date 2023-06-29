@@ -1,1 +1,1 @@
-All rights reserved @Dong-gle 2023
+© 2023 dong-gle - All Rights Reserved.
