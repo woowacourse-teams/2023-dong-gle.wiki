@@ -9,7 +9,7 @@
 </code></pre></div>
 </p>
 <h1 align="middle">동글</h1>
-<p align="middle"><strong>동(同)글</strong>을 <strong>동글</strong> 에서 편리하게 관리하고 포스팅하자!</p>
+<p align="middle">📝같은 글을 한 번에 포스팅하자! 블로그 포스트 관리 툴, 동글✍️</p>
 
 ## 팀원 소개
 
