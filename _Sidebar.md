@@ -1,4 +1,4 @@
-# 💎 동글(Dong-gle)
+# 💎 동글(dong-gle)
 
 ## [Home](https://github.com/woowacourse-teams/2023-dong-gle/wiki)
 
@@ -9,12 +9,13 @@
 ---
 
 ### 팀 규칙
-- [Kick-Off](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 - [Who are we?](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%8F%99%EA%B8%80-%ED%8C%80%EC%9B%90%EB%93%A4%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4-%E2%98%BA%EF%B8%8E)
 - [Team Ground Rule](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [Meeting Rule](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%9A%8C%EC%9D%98-%EA%B7%9C%EC%B9%99)
 - [Branch Convention](https://github.com/woowacourse-teams/2023-dong-gle/wiki/Git-Branch-&-Merge-%EC%A0%84%EB%9E%B5)
 - [Commit Convention]()
 - [Issue&PR Convention]()
-
+---
+### 회의
+- [Kick-Off](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 <br/>
