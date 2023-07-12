@@ -1,5 +1,5 @@
-## Git Branch & Merge 전략
-### ✅ Git Flow
+# Git Branch & Merge 전략
+## ✅ Git Flow
 
 1. `Issue` (작업 티켓) 생성
 2. `develop` 브랜치에서 `Issue` 단위로 **작업 브랜치 생성**<br/>
@@ -15,7 +15,7 @@ a. front-end와 back-end의 기능이 모두 온전히 실행되는지 테스트
 
 <br/>
 
-### Git Branch
+## Git Branch
 
 ```mermaid
 %%{init: { 'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel': false } } }%%
@@ -58,7 +58,7 @@ merge hotfix
 
 <br/>
 
-### Git Merge 전략
+## Git Merge 전략
 
 - `feature` → `develop` : **Squash & Merge**
 - `develop` → `main` : **Create merge commit**
