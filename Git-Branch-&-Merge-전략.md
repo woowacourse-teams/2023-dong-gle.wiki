@@ -20,8 +20,8 @@ a. front-end와 back-end의 기능이 모두 온전히 실행되는지 테스트
 |:---:|---|---|---|
 |main|주요 브랜치|삭제 X|production, 서버에 배포될 브랜치|
 |develop|개발 브랜치|삭제 X|frontend, backend, hotfix 브랜치가 합쳐질 개발 브랜치|
-|feature|신규 기능 개발|`develop`에 머지 후 삭제|issue에 해당하는 feature 구현 브랜치 <br/> &nbsp;&nbsp;◦ `feature/{작업이름}-{이슈번호}` 형식 <br/> &nbsp;&nbsp;◦ 작업이름은 kebab-case로 한다. <br/> &nbsp;&nbsp;◦ e.g.) `feature/social-123`|
-|hotfix|버그, 에러 수정|`develop`, `main` 머지 후 삭제|서버에 배포되었거나, 기능 구현이 완료된 상황에서 급히 버그 픽스를 해야 할 때 생성하는 브랜치<br/> &nbsp;&nbsp;◦ `hotfix/{작업이름}-{이슈번호}` 형식 <br/> &nbsp;&nbsp;◦ 작업이름은 kebab-case로 한다. <br/> &nbsp;&nbsp;◦ e.g.) `hotfix/social-123`|
+|feature|신규 기능 개발|`develop`에 머지 후 삭제|issue에 해당하는 feature 구현 브랜치 <br/> &nbsp;&nbsp;◦ `feature/{작업이름}-{이슈번호}` 형식 <br/> &nbsp;&nbsp;◦ 작업이름은 `kebab-case`로 한다. <br/> &nbsp;&nbsp;◦ e.g.) `feature/social-123`|
+|hotfix|버그, 에러 수정|`develop`, `main` 머지 후 삭제|서버에 배포되었거나, 기능 구현이 완료된 상황에서 급히 버그 픽스를 해야 할 때 생성하는 브랜치<br/> &nbsp;&nbsp;◦ `hotfix/{작업이름}-{이슈번호}` 형식 <br/> &nbsp;&nbsp;◦ 작업이름은 `kebab-case`로 한다. <br/> &nbsp;&nbsp;◦ e.g.) `hotfix/social-123`|
 
 <br/>
 
