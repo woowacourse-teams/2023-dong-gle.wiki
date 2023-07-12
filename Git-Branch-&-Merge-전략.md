@@ -16,6 +16,39 @@ a. front-end와 back-end의 기능이 모두 온전히 실행되는지 테스트
 <br/>
 
 ### Git Branch
+
+```mermaid
+%%{init: { 'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel': false } } }%%
+gitGraph
+        commit
+branch develop order: 2
+commit
+branch feature1 order: 3
+commit
+checkout develop
+branch feature2 order: 4
+commit
+checkout develop
+merge feature2
+checkout feature1
+commit
+checkout develop
+merge feature1
+checkout main
+merge develop
+branch hotfix order: 1
+commit
+commit
+checkout develop
+commit
+checkout develop
+merge hotfix
+checkout main
+merge hotfix
+```
+
+<br/>
+
 |branch|role|rule|description|
 |:---:|---|---|---|
 |main|주요 브랜치|삭제 X|production, 서버에 배포될 브랜치|
