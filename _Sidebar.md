@@ -14,7 +14,7 @@
 - [Meeting Rule](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%9A%8C%EC%9D%98-%EA%B7%9C%EC%B9%99)
 - [Branch Convention](https://github.com/woowacourse-teams/2023-dong-gle/wiki/Git-Branch-&-Merge-%EC%A0%84%EB%9E%B5)
 - [Commit Convention]()
-- [Issue&PR Convention]()
+- [Issue&PR Convention](https://github.com/woowacourse-teams/2023-dong-gle/wiki/Issue-&-PR-Message-Convention)
 ---
 ### 👥 회의
 - [Kick-Off](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
