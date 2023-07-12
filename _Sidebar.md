@@ -1,4 +1,4 @@
-# 💎 동글 💎
+# 💎 동글 (Dong-gle) 💎
 
 ## [Home](https://github.com/woowacourse-teams/2023-dong-gle/wiki)
 
@@ -16,4 +16,5 @@
 - [Branch Convention](https://github.com/woowacourse-teams/2023-dong-gle/wiki/Git-Branch-&-Merge-%EC%A0%84%EB%9E%B5)
 - [Commit Convention]()
 - [Issue&PR Convention]()
----
+
+</br>
