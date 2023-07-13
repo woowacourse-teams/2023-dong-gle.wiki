@@ -44,10 +44,15 @@
 - 세부 메시지
     
     ```markdown
-    🛠️ Issue
+    ### 🛠️ Issue
     - closed: #3
     
-    ✅ Tasks
+    ### ✅ Tasks
+    - 
     
-    📝 Note
+    ### ⏰ Time Difference
+    - `기존 예상 시간` -> `실제 소요 시간`
+    
+    ### 📝 Note (optional)
+    - 
     ```
