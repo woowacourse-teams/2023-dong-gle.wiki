@@ -13,12 +13,13 @@
 - [글 올리기](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EA%B8%80-%EC%98%AC%EB%A6%AC%EA%B8%B0
 )
 - [글 발행하기](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EA%B8%80-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)
+- [FAQ](https://github.com/woowacourse-teams/2023-dong-gle/wiki/FAQ)
+
 #### 동글 글 형식 지원 범위
 
 - [마크다운 지원 범위](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
 - [노션 지원 범위](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%85%B8%EC%85%98-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
 
-#### [FAQ](https://github.com/woowacourse-teams/2023-dong-gle/wiki/FAQ)
 ---
 ### ✏️ 기획서
 - [페르소나 및 시나리오](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
