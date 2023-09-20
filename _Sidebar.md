@@ -15,7 +15,7 @@
 - [글 발행하기](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EA%B8%80-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)
 - [FAQ](https://github.com/woowacourse-teams/2023-dong-gle/wiki/FAQ)
 
-#### 동글 글 형식 지원 범위
+#### 동글 지원 범위
 
 - [마크다운 지원 범위](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
 - [노션 지원 범위](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%85%B8%EC%85%98-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
