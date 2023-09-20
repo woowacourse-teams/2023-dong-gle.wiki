@@ -16,4 +16,4 @@
     
 ### 글을 올렸는데 형식이 깨져요.
     
-→ 지원 범위(지원 범위 링크)를 확인해주세요. 만약 지원되는 형식인데도 깨진다면 문의해주세요.
+→ 지원 범위([노션](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%85%B8%EC%85%98-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84),[미디움](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84))를 확인해주세요. 만약 지원되는 형식인데도 깨진다면 문의해주세요.
