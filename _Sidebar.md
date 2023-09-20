@@ -2,6 +2,16 @@
 
 ## [🏡 Home](https://github.com/woowacourse-teams/2023-dong-gle/wiki)
 
+### 📖 도움말
+
+#### 동글 사용법
+
+
+#### 동글 글 형식 지원 범위
+
+
+#### FAQ
+
 ### ✏️ 기획서
 - [페르소나 및 시나리오](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [기능 명세서](https://github.com/woowacourse-teams/2023-dong-gle/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C#%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
